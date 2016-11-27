@@ -1,5 +1,3 @@
-Now that that is over with.  
-
 ## Car Power System
 
 Quick run down of what I'm dealing with. I have a 2005 Subaru Impreza Hatchback that I wanted to create a dedicated power supply port for and find a space behind the dash to house Arduino Raspberry Pi or Tessel 2 projects. I started by disassembling the center console starting at the stick shift and working my way up to the top of the dash.  
