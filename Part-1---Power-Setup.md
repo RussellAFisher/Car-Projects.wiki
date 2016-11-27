@@ -37,3 +37,5 @@ After tinkering with the system for a bit, the toggle switch that I had original
 I ran the (+) lead through the switch so that it turns the system on when pulled out and off when pushed in. 
 
 Now I have a power setup that takes ~14VDC through a switch, then through a fuse, converts it to 5-12VDC and then can be used to power pretty much any system I can cram into my car (WOO!). 
+
+### Up next [GPS Homing build](https://github.com/RussellAFisher/ArduinoGPSCompass/wiki/Part-2---GPS-Homing-Device)
