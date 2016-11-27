@@ -10,7 +10,7 @@ I ran the antenna wire behind the stereo and climate controls and it ended up co
 
 <img src="https://github.com/RussellAFisher/ArduinoGPSCompass/blob/master/Images/IMAG1058.jpg" width="500px">
 
-Below is an image of a test run of the Arduino build with the GPS homing script running. Since I'm at home, it's lighting up the 1 index LED green with a smidge of yellow. 
+Below is an image of a test run of the Arduino build with the [GPS homing script](https://github.com/RussellAFisher/ArduinoGPSCompass/blob/master/GPS_Compass.ino) running. Since I'm at home, it's lighting up the 1 index LED green with a smidge of yellow. 
 
 <img src="https://github.com/RussellAFisher/ArduinoGPSCompass/blob/master/Images/IMAG1062.jpg" width="500px">
 
