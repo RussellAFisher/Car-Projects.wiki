@@ -8,4 +8,4 @@ I used my working knowledge of electrical and car power systems to create a syst
 
 Now that thats over with.
 
-[Power Setup] (https://github.com/RussellAFisher/ArduinoGPSCompass/wiki/Power-Setup)
+[Part 1 - Power Setup] (https://github.com/RussellAFisher/ArduinoGPSCompass/wiki/Part-1---Power-Setup)
